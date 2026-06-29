@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eee;
+}
+
+.convertisseur {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px auto;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 340px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.convertisseur h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+input[type="number"], select, button {
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="number"] {
+  width: 100%;
+}
+
+.devises {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.devises select {
+  flex: 1;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  background: #c0392b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a5281b;
+}
+
+#resultat {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
